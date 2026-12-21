@@ -1,0 +1,46 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Skyling-ux/btc-ticker.git
+    commit_sha: d7e1b60de2d5ca95b6eb009dc23033e67f7caffa
+
+category: info-feeds
+
+short_description: Live Bitcoin price in USD or EUR with a candle strip, round levels and a tick animation.
+
+description: |-
+  ## What you see
+
+  - The Bitcoin price in whole US dollars or euros, with a small currency mark under it. A six-digit price keeps every digit; with a separator it is drawn in narrower digits.
+  - Under the price, the last 10 candles as green and red dots: 15 minutes, 1 hour or 4 hours each.
+  - Top right, the last round level the price crossed today, such as 45K, with a green triangle if it rose through it and a red one if it fell.
+  - Bottom right, the change over the last 24 hours in percent.
+  - When the price moves by 50 or more, a green or red triangle rises or falls top right for two seconds.
+  - Without a connection the display says so: No Wi-Fi or No data. A price that could not be updated stays on screen, dimmed, with a red x.
+
+  ## Settings
+
+  - Currency, price source, candle span and the step of the round levels.
+  - How often the price is fetched: every 3 to 60 seconds, 10 by default.
+  - The tick animation can be switched off, and the smallest move that starts it can be set from 0 (every change) to 1000. It is 50 by default.
+  - Thousands separator: 45.000, 45,000 or 45000.
+  - Changes apply within a few seconds, without restarting the app.
+
+  ## Data
+
+  Public market data from Binance, no account or key needed. Where Binance cannot be reached, the app switches to Bitstamp automatically. The US dollar price on Binance is the price in USDT. The app is not affiliated with either exchange, and what it shows is not investment advice.
+
+  For a price every second there is a small companion script for your computer in the repository. It is optional.
+
+controls:
+  ok: Fetch the price now
+  back: Quit the app
+
+changelog: |-
+  First release: the live price in US dollars or euros, a candle strip, round levels, the 24 h change and a tick animation.
+
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-4.png
